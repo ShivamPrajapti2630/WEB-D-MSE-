@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ai Research — Open Machine Intelligence &amp; Systems</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Ai Research</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#featured">Featured</a>
+        <a href="#areas">Research Areas</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Advancing foundational machine intelligence and open scientific computing.</h1>
+        <p>
+          We publish reproducible research, lightweight inference systems, and open evaluation
+          datasets built to run reliably outside hyperscale clusters.
+        </p>
+        <div class="hero-actions">
+          <a href="#publications" class="btn btn-primary">Browse Publications</a>
+          <a href="#areas" class="btn btn-outline">Explore Research Areas</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=720&q=70"
+          alt="Laptop and code editor on a wooden desk"
+          data-fallback="Research Workspace"
+        />
+        <span class="media-caption">Systems &amp; Reasoning Lab — Autumn 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Highlights -->
+  <section id="featured" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Work</h2>
+        <p>Selected technical reports and open-source releases from our group.</p>
+      </div>
+
+      <div class="featured-grid">
+        <article class="card featured-card">
+          <img
+            src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=640&q=70"
+            alt="Handwritten mathematical notes and open notebook"
+            data-fallback="Reasoning Notes"
+          />
+          <div class="card-body">
+            <span class="tag tag-teal">Reasoning</span>
+            <h3>Structured Verification in Compact Models</h3>
+            <p>
+              Training 7B-parameter models to check intermediate proof steps before emitting final answers.
+            </p>
+            <button class="text-link featured-btn" data-featured="0">Read abstract →</button>
+          </div>
+        </article>
+
+        <article class="card featured-card">
+          <img
+            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=640&q=70"
+            alt="Server rack wiring in a university lab"
+            data-fallback="Server Hardware"
+          />
+          <div class="card-body">
+            <span class="tag tag-amber">Systems &amp; Efficiency</span>
+            <h3>Sub-4-Bit KV Cache for Long Contexts</h3>
+            <p>
+              Reducing memory bandwidth bottlenecks during 128k-token inference on single-GPU setups.
+            </p>
+            <button class="text-link featured-btn" data-featured="1">Read abstract →</button>
+          </div>
+        </article>
+
+        <article class="card featured-card">
+          <img
+            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=640&q=70"
+            alt="Desk setup with research papers and pen"
+            data-fallback="Evaluation Study"
+          />
+          <div class="card-body">
+            <span class="tag tag-slate">Safety &amp; Eval</span>
+            <h3>Measuring Calibration Under Multi-Turn Critique</h3>
+            <p>
+              A benchmark suite testing whether models hold accurate answers when challenged by users.
+            </p>
+            <button class="text-link featured-btn" data-featured="2">Read abstract →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Areas -->
+  <section id="areas" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Research Areas</h2>
+        <p>Select an area below to filter recent publications.</p>
+      </div>
+
+      <div class="areas-grid">
+        <button class="area-card" data-area="Reasoning">
+          <div class="area-top">
+            <span class="area-index">01</span>
+            <span class="area-arrow">↗</span>
+          </div>
+          <h3>Reasoning</h3>
+          <p>Step-by-step deduction, formal verification, and self-correction in language models.</p>
+        </button>
+
+        <button class="area-card" data-area="Systems & Efficiency">
+          <div class="area-top">
+            <span class="area-index">02</span>
+            <span class="area-arrow">↗</span>
+          </div>
+          <h3>Systems &amp; Efficiency</h3>
+          <p>Quantization, speculative decoding, and kernel optimization for commodity hardware.</p>
+        </button>
+
+        <button class="area-card" data-area="Safety & Eval">
+          <div class="area-top">
+            <span class="area-index">03</span>
+            <span class="area-arrow">↗</span>
+          </div>
+          <h3>Safety &amp; Eval</h3>
+          <p>Uncertainty calibration, sycophancy testing, and reproducible evaluation harnesses.</p>
+        </button>
+
+        <button class="area-card" data-area="Open Datasets">
+          <div class="area-top">
+            <span class="area-index">04</span>
+            <span class="area-arrow">↗</span>
+          </div>
+          <h3>Open Datasets</h3>
+          <p>Contamination-free code repositories, scientific corpora, and permissive training splits.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Publications (5 Entries) -->
+  <section id="publications" class="section">
+    <div class="container">
+      <div class="section-header pub-header">
+        <div>
+          <h2>Recent Publications</h2>
+          <p id="pubCount">Showing 5 publications</p>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Filter by title, author, or keyword..."
+            aria-label="Search publications"
+          />
+        </div>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="All">All (5)</button>
+        <button class="filter-btn" data-filter="Reasoning">Reasoning</button>
+        <button class="filter-btn" data-filter="Systems & Efficiency">Systems &amp; Efficiency</button>
+        <button class="filter-btn" data-filter="Safety & Eval">Safety &amp; Eval</button>
+        <button class="filter-btn" data-filter="Open Datasets">Open Datasets</button>
+      </div>
+
+      <div class="pub-list" id="pubList">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70"
+          alt="Small group of researchers reviewing notes around a table"
+          data-fallback="Research Team"
+        />
+      </div>
+      <div class="about-content">
+        <h2>Open Artifacts by Default</h2>
+        <p>
+          Every paper published at <strong>Ai Research</strong> ships with clean evaluation scripts,
+          model checkpoints, and dataset manifests so independent engineers can reproduce our numbers
+          on standard hardware.
+        </p>
+        <ul class="about-list">
+          <li>MIT and Apache-2.0 licensed reference implementations</li>
+          <li>Deterministic evaluation seeds and raw benchmark logs</li>
+          <li>Collaborations with university labs and independent contributors</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Ai Research</div>
+        <p class="footer-note">Open publications in machine reasoning, efficient systems, and evaluation.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#featured">Featured</a>
+        <a href="#areas">Areas</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Ai Research. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Paper Reader & BibTeX Modal -->
+  <div class="modal-backdrop" id="paperModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div class="modal-meta">
+          <span class="tag tag-teal" id="modalCategory">Reasoning</span>
+          <span class="modal-venue" id="modalVenue">2026</span>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      </div>
+
+      <h3 id="modalTitle">Paper Title</h3>
+      <p class="modal-authors" id="modalAuthors">Authors</p>
+
+      <div class="modal-section">
+        <h4>Abstract</h4>
+        <p id="modalAbstract"></p>
+      </div>
+
+      <div class="modal-section">
+        <div class="bibtex-header">
+          <h4>BibTeX Citation</h4>
+          <button class="btn btn-outline btn-sm" id="copyBibtexBtn">Copy BibTeX</button>
+        </div>
+        <pre class="bibtex-box" id="modalBibtex"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
